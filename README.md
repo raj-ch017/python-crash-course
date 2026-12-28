@@ -1,4 +1,4 @@
-<h1 align="center">Crash Course on Python: my solutions</h1>
+<h1 align="center">Crash Course on Python</h1>
 
 My solutions to 60 exercises from [Crash Course on Python](https://www.coursera.org/learn/python-crash-course), a course by Google on Coursera. This is where I started learning Python.
 
